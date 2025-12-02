@@ -1,0 +1,23 @@
+{
+  "name": "downloadjson",
+  "version": "1.0.0",
+  "description": "backend website for downloading JSON to CSV file microservice",
+  "license": "ISC",
+  "author": "Anil Verman",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "production": "npx forever start server.js",
+    "stop_production": "npx forever stop server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "forever": "^4.0.3",
+    "nodemon": "^3.1.11"
+  }
+}
